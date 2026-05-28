@@ -1,0 +1,380 @@
+/* === Reset and Base === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.8;
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+/* === Header === */
+header {
+    background-color: #000000;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 2px solid #a8a8a8;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #FFFFFF;
+}
+
+header p {
+    max-width: 700px;
+    margin: 10px auto 20px;
+    color: #FFFFFF;
+}
+
+/* === Navigation Bar === */
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #4400ff;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #ff00ff;
+    color: black;
+}
+
+/* === Section Styling === */
+.section {
+    padding: 40px 10px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* === About Section === */
+.about-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 20px;
+    background-color: #4400ff3d;
+    border-radius: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.about-content p {
+    max-width: 600px;
+    text-align: justify;
+}
+
+/* === Experience Section === */
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 20px;
+}
+
+.experience-card {
+    background: #4400ff3d;
+    border-radius: 8px;
+    padding: 22px 18px;
+    margin-bottom: 22px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    transition: box-shadow 0.2s;
+}
+
+.experience-card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+.read-more-btn {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 7px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 8px;
+    font-size: 15px;
+    transition: background 0.2s;
+}
+
+.read-more-btn:hover {
+    background: #0056b3;
+}
+
+/* === Projects Section === */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #4400ff3d;
+    padding: 20px;
+    border: 2px solid #eee;
+    border-radius: 20px;
+    text-align: left;
+    transition: transform 1.3s ease;
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.project-card:hover {
+    transform: scale(1.03);
+}
+
+/* === Skills Map Section === */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    background-color: #4400ff3d;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.skill ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+/* === Education Section === */
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 20px;
+}
+
+.education-card {
+    background-color: #4400ff3d;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* === Elevator Pitch === */
+.elevator-pitch-content {
+    text-align: left;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background-color: #550000;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.video-container {
+    margin-top: 20px;
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* === Social Media Section === */
+.social-media {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.social-media ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-media li a {
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.social-media li a:hover {
+    text-decoration: underline;
+}
+
+/* === Contact Section === */
+#contact-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    resize: vertical;
+}
+
+#contact-form button {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+#contact-form button:hover {
+    background-color: #0056b3;
+}
+
+/* === Footer === */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f0f0f0;
+    color: #555;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+/* === Achievements Section === */
+.achievements-list {
+    background: #4400ff3d;
+    padding: 2rem 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    max-width: 870px;
+    margin: 0 auto 2rem auto;
+    color: #fff;
+    list-style: disc inside;
+    font-size: 1.08rem;
+}
+
+.achievements-list li {
+    margin-bottom: 1rem;
+    line-height: 1.7;
+    padding-left: 0.5rem;
+}
+
+/* === Vision & Mission Section === */
+#vision-mission .vision-mission-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background: #ff00ff;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-top: 2rem;
+}
+
+#vision-mission .vision, 
+#vision-mission .mission {
+    flex: 1 1 330px;
+    background: #000000;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    color: #fff;
+}
+
+#vision-mission h3 {
+    color: #2d6cdf;
+    margin-bottom: 1rem;
+}
+
+#vision-mission ul {
+    padding-left: 1.2rem;
+}
+
+#vision-mission li {
+    margin-bottom: 0.7rem;
+    line-height: 1.6;
+}
+
+/* === Responsive Media Queries === */
+@media (max-width: 800px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .project-card img {
+        height: auto;
+    }
+
+    .profile-img {
+        width: 150px;
+    }
+
+    .experience-grid,
+    .project-grid,
+    .skills-grid,
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #vision-mission .vision-mission-container {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .achievements-list {
+        padding: 1rem 0.5rem;
+        font-size: 1rem;
+    }
+}
